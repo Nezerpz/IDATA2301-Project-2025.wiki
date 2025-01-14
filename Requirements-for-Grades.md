@@ -3,7 +3,6 @@
 - Application state changes during lifecycle
 - DOM modification with JavaScript
 - At least one REST API request
-
 - Responsive design
 - Accessibility principles
 - Aesthetically pleasing
