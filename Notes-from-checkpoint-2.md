@@ -5,6 +5,8 @@ Order status in databawse
 Remove the manufacturer table
 Car status according to orders
 
+Update wireframes and be more thorough
+
 Initial search for the date that the car wants to be rented for, filtering more spesifically after.
 
 Store path to the image in a database for the image 
